@@ -1,88 +1,114 @@
-# 🌍 Sent Global Mission – Nonprofit Donation & Mission Website
 
-**Website:** https://sentglobalmission.com  
-**Platform:** WordPress (Elementor)
+<div align="left">
 
----
+# Sent Global Mission – Charity and Mission
 
-## 📌 Project Overview
+<a href="https://sentglobalmission.com" target="_blank">🌐 Visit Website</a>
 
-**Sent Global Mission** is a faith-based nonprofit website designed to support **global missions, outreach programs, and donations**.  
-The platform serves as an awareness, engagement, and fundraising hub, enabling supporters to learn about the mission, explore initiatives, and contribute securely.
+![WordPress](https://img.shields.io/badge/Platform-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Builder-Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![Charity](https://img.shields.io/badge/Category-Charity%20%26%20Mission-green?style=for-the-badge)
 
-The primary focus of the project was to create a **trust-driven, emotionally engaging, and easy-to-navigate donation website** that clearly communicates purpose and impact.
+<p>
+<strong>Platform:</strong> WordPress (Elementor)
+</p>
 
----
+</div>
 
-## 🎯 Project Goals
+<hr>
 
-- Communicate the mission and vision clearly  
-- Encourage donations through a simple and secure flow  
-- Build trust and credibility with supporters  
-- Create a flexible Elementor-based layout for ongoing updates  
+## 📌 Project Summary
 
----
+Sent Global Mission is a charity, with a remit to further global mission work and community outreach. It acts as an information and engagement source and also provides a secure method for people to donate to the cause.
 
-## 🚀 Key Features & Custom Development
+The project aimed to produce a secure and engaging website which instils trust and effectively showcases the charity’s remit and work.
 
-### 🤝 Donation & Giving Experience
-- Clear donation call-to-actions across key pages  
-- Simple and intuitive donation flow  
-- Trust-focused messaging to encourage contributions  
+<hr>
 
-### 📖 Mission & Impact Storytelling
-- Structured sections for mission, vision, and global outreach  
-- Content designed to emotionally connect with supporters  
-- Clear presentation of programs and initiatives  
+## 🎯 Project Aims
 
-### 🎨 Elementor-Based Custom Design
-- Custom-designed Elementor sections and layouts  
-- Clean, minimal design aligned with nonprofit branding  
-- Consistent typography and spacing for readability  
+- Effectively convey the remit and vision
+- Provide an uncomplicated and secure method for people to donate
+- Instil trust in the charity
+- Produce adaptable Elementor webpages for continual editing.
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and content for fast load times  
-- Smooth navigation for all user types  
+<hr>
 
----
+## ⚙️ Key Features / Bespoke Features
 
-## 🏢 Organization & Cause Context
+### Giving & Donating
 
-Sent Global Mission is dedicated to **serving communities and spreading hope through global missions and outreach efforts**.
+- Visible and clear areas on the page inviting people to give
+- Uncomplicated donation process
+- Information highlighting how giving can be used to further the charity’s aims
 
-The website supports:
-- Mission awareness and storytelling  
-- Donation-based fundraising  
-- Community engagement and support  
-- Ongoing content updates and campaigns  
+### About Us & Our Work
 
-The design reflects **compassion, trust, and clarity**, ensuring visitors feel confident supporting the mission.
+- Clearly defined information on the charity’s remit, vision and global mission
+- Information presented to emotionally engage those viewing it
+- Well organised display of work and outreach
 
----
+### Bespoke Elementor Design
 
-## 🧰 Technical Stack
+- Bespoke Elementor webpage features and page design
+- Minimal and elegant design appropriate for a charity
+- Uniform font type and size for optimal legibility
 
-- **CMS:** WordPress  
-- **Builder:** Elementor  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Donations:** Secure donation integration  
-- **Performance:** Optimised for speed and mobile usability  
+### Responsive & Optimised
 
----
+- Fully responsive for desktop, tablet and mobile
+- Images and data have been optimised so that webpages can be loaded quickly
+- All users benefit from seamless navigation
 
-## 🎯 Outcome
+<hr>
 
-The final website delivers:
+## 🏢 About the Business & Cause
 
-- Clear and impactful mission communication  
-- Smooth and secure donation experience  
-- Strong trust-building nonprofit design  
-- Easy content updates using Elementor  
-- A scalable foundation for future campaigns  
+Sent Global Mission works within and for communities and is committed to instilling hope through global mission and outreach work.
 
----
+The website facilitates:
 
-👤 **Author**  
-Developed by **Anjali Khare**  
-For portfolio and demonstration purposes.
+- Raising and sharing awareness of the charity’s mission
+- Fundraising via donations
+- Community involvement and aid
+- Editing of, and running of, campaigns
+
+Its design is both empathetic and trustworthy and enables people to confidently donate to further the mission.
+
+<hr>
+
+## 🛠️ Tools Used
+
+| Category | Technology / Details |
+|---|---|
+| CMS | WordPress |
+| Builder | Elementor |
+| Front-end | HTML, CSS and JavaScript |
+| Donation functionality | Secure |
+| Performance | Optimised for speed and mobile friendliness |
+
+<hr>
+
+## 🚀 Project Results
+
+- Information on the charity’s mission is effectively and powerfully conveyed.
+- People can easily and securely donate.
+- Excellent trustworthy charity design has been produced.
+- Pages can be readily edited using Elementor.
+- There is a good basis for future campaign development.
+
+<hr>
+
+## 👩‍💻 Designer
+
+**Anjali Khare**
+
+(Demonstrative and portfolio use only.)
+
+<hr>
+
+<div align="left">
+
+<a href="https://sentglobalmission.com" target="_blank">🌐 Visit Sent Global Mission</a>
+
+</div>
